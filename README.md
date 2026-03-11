@@ -1,2 +1,3 @@
 # nombre_de_su_app_NUEVAS
-PROYECTO INTEGRADOR NUEVAS
+Juan Pedro Perez Restrepo 
+
